@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voting dApp - Truffle &amp; Ganache</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.13.4/ethers.umd.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>Decentralized Voting System</h1>
+
+        <img width="80" alt="Ballot box icon"
+         src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='15' y='45' width='70' height='45' rx='6' fill='%23245b91'/><rect x='35' y='52' width='30' height='5' rx='2' fill='white'/><rect x='38' y='10' width='24' height='40' fill='white' stroke='%23245b91' stroke-width='3'/></svg>">
+
+        <p>Assignment 3: smart contract deployed with Truffle on a local Ganache blockchain.</p>
+
+        <h2>Connect Your Wallet</h2>
+        <button id="connectButton">Connect MetaMask</button>
+        <p id="walletStatus">Wallet not connected.</p>
+        <p id="networkStatus">Network: Not connected</p>
+
+        <h2>Available Candidates</h2>
+        <p>Select one candidate to cast your vote.</p>
+
+        <div id="candidates">Connect your wallet to see candidates.</div>
+
+        <button id="refreshButton">Refresh Results</button>
+
+        <h2>Transaction Status</h2>
+        <p id="message">No transaction submitted yet.</p>
+        <p id="owner"></p>
+        <p id="contractInfo"></p>
+
+        <h2>About This Project</h2>
+        <p>This dApp talks to a Solidity contract deployed using Truffle on Ganache.</p>
+
+        <h3>Features</h3>
+        <ul>
+            <li>Connect using MetaMask (Ganache network).</li>
+            <li>View candidates and vote counts.</li>
+            <li>Cast a vote as a blockchain transaction.</li>
+            <li>Each wallet can vote only once.</li>
+        </ul>
+
+        <p>
+            <a href="https://archive.trufflesuite.com/guides/pet-shop/" target="_blank">Truffle Pet Shop Guide</a>
+        </p>
+
+        <p>Voting System dApp | Truffle &amp; Ganache</p>
+    </div>
+
+    <script src="contract-address.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
